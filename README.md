@@ -1,15 +1,19 @@
-<h1 align="center">Hola 👋, soy Facundo</h1>
-<img src="./banner para github.png" alt="banner"/>
-<h3 align="center">Backend / Full Stack Developer · Node.js · SQL Server · IA Aplicada</h3>
+# Hola, soy Facundo 👋
 
-- 💬 Preguntame sobre: **Node.js, JavaScript, SQL Server, integración de APIs REST, automatización de procesos e IA aplicada (bots de WhatsApp con la API oficial de Meta).**
+**Técnico Superior Analista en Sistemas** · Desarrollador Backend · IA Aplicada · Buenos Aires
 
-- 📫 Contácteme en: **facundo-grodriguez@hotmail.com**
+Construyo APIs, automatizaciones y bots que resuelven tareas concretas de un negocio.
 
-<h3 align="left">Conectate conmigo:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/facundo-grodriguez/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/facundo-grodriguez/" height="30" width="40"/></a>
-</p>
+## Proyectos
 
-<h3 align="left">lenguajes y herramientas:</h3>
-<p align="left"> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/sql-server" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" alt="sql server" width="40" height="40"/> </a> <a href="https://business.whatsapp.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/whatsapp/whatsapp-icon.svg" alt="whatsapp business api" width="40" height="40"/> </a> </p>
+- **[Recibos de sueldo](https://github.com/facundo-grodriguez/recibos-de-sueldo)**: importa, valida y genera recibos en PDF (Anexo III). En piloto con un estudio contable.
+- **[Bot de WhatsApp](https://github.com/facundo-grodriguez/whatsapp-bot)**: atiende el primer contacto con la API oficial de Meta.
+- **[Administración de alquileres](https://github.com/facundo-grodriguez/administracion-alquileres)**: bot de Telegram con IA para cobros, gastos y vencimientos.
+
+## Tecnologías
+
+TypeScript · Node.js · SQL Server · PostgreSQL · APIs REST · Git
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/facundo-grodriguez/) · facundo-grodriguez@hotmail.com
