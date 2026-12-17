@@ -1,5 +1,7 @@
 # Hola, soy Facundo 👋
 
+<img src="./banner para github.png" alt="banner"/>
+
 **Técnico Superior Analista en Sistemas** · Desarrollador Backend · IA Aplicada · Buenos Aires
 
 Construyo APIs, automatizaciones y bots que resuelven tareas concretas de un negocio.
