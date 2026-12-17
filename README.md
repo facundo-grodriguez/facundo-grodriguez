@@ -1,6 +1,6 @@
 # Hola, soy Facundo 👋
 
-<img src="./banner para github.png" alt="banner"/>
+<img src="./banner.svg" alt="Facundo Rodriguez, Desarrollador Backend, IA Aplicada"/>
 
 **Técnico Superior Analista en Sistemas** · Desarrollador Backend · IA Aplicada · Buenos Aires
 
